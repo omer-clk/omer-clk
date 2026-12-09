@@ -1,16 +1,10 @@
- <div align="center">
+<div align="center">
 
-  <img src="./banner.png" width="100%" alt="Omer GitHub Banner" />
+  <img src="./banner.png" width="100%" alt="omer-clk terminal banner" />
 
-  # `omer-clk`
-
-  **Engineering Student | Developer | Technology Enthusiast**
+  **Engineering Student | Developer**
 
   *Learning, building and exploring the world of technology.*
-
-  ![](https://img.shields.io/badge/Status-Online-00FF9C?style=flat-square&labelColor=080B0E)
-  ![](https://img.shields.io/badge/Focus-Engineering-00FF9C?style=flat-square&labelColor=080B0E)
-  ![](https://img.shields.io/badge/Theme-Terminal-00FF9C?style=flat-square&labelColor=080B0E)
 
 </div>
 
@@ -18,54 +12,40 @@
 
 ### `> whoami`
 
-```bash
-Name: Omer
-Role: Engineering Student
-Interests:
-  - Software Development
-  - Computer Science
-  - Engineering
-  - Artificial Intelligence
-  - Technology & Innovation
-
-Status: Always Learning
+```yaml
+name: Omer
+role: Engineering Student
+languages: [C, Python, C#]
+interests: [Software Development, Computer Science, Artificial Intelligence]
+status: Always Learning
 ```
 
-### `> current_mission`
+### `> tech_stack`
 
-- Exploring software development.
-- Improving problem-solving skills.
-- Building interesting projects.
-- Learning something new every day.
+![C](https://img.shields.io/badge/C-080B0E?style=for-the-badge&logo=c&logoColor=00FF9C)
+![Python](https://img.shields.io/badge/Python-080B0E?style=for-the-badge&logo=python&logoColor=00FF9C)
+![C#](https://img.shields.io/badge/C%23-080B0E?style=for-the-badge&logo=dotnet&logoColor=00FF9C)
+![SQLite](https://img.shields.io/badge/SQLite-080B0E?style=for-the-badge&logo=sqlite&logoColor=00FF9C)
+![Git](https://img.shields.io/badge/Git-080B0E?style=for-the-badge&logo=git&logoColor=00FF9C)
+
+### `> ls projects/`
+
+- [`healthy-living-tracker`](https://github.com/omer-clk/healthy-living-tracker)
+- [`salon-reservation-system`](https://github.com/omer-clk/salon-reservation-system)
+- [`vki-hesaplayici`](https://github.com/omer-clk/vki-hesaplayici)
 
 ### `> github_stats`
 
 <div align="center">
 
-  <img src="https://github-stats-extended.vercel.app/api?username=omer-clk&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=080B0E&title_color=00FF9C&icon_color=00FF9C&text_color=83DDBA" height="165" />
-
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=omer-clk&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=080B0E&title_color=00FF9C&text_color=83DDBA" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=omer-clk&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=080B0E&title_color=00FF9C&text_color=83DDBA" height="165" alt="Top languages" />
 
 </div>
 
-  ```bash
-  omer@github:~$ echo "Building something cool..."
-  ```
+---
+
+<div align="center">
 
   **Thanks for visiting!**
 
 </div>
-<!--
-**omer-clk/omer-clk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
