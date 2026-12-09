@@ -42,15 +42,11 @@ Status: Always Learning
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=omer-clk&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=080B0E&title_color=00FF9C&icon_color=00FF9C&text_color=83DDBA" />
+  <img src="https://github-stats-extended.vercel.app/api?username=omer-clk&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=080B0E&title_color=00FF9C&icon_color=00FF9C&text_color=83DDBA" height="165" />
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omer-clk&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=080B0E&title_color=00FF9C&text_color=83DDBA" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=omer-clk&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=080B0E&title_color=00FF9C&text_color=83DDBA" height="165" />
 
 </div>
-
----
-
-<div align="center">
 
   ```bash
   omer@github:~$ echo "Building something cool..."
