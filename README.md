@@ -2,7 +2,7 @@
 
   <img src="./banner.png" width="100%" alt="omer-clk terminal banner" />
 
-  **Information Systems Engineering Student @ MSKU | Cybersecurity Trainee**
+  **Information Systems Engineering Student @ MSKU**
 
   *Learning, building and exploring the world of technology.*
 
