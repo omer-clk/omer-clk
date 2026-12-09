@@ -2,7 +2,7 @@
 
   <img src="./banner.png" width="100%" alt="omer-clk terminal banner" />
 
-  **Engineering Student | Developer**
+  **Information Systems Engineering Student @ MSKU | Cybersecurity Trainee**
 
   *Learning, building and exploring the world of technology.*
 
@@ -13,10 +13,14 @@
 ### `> whoami`
 
 ```yaml
-name: Omer
-role: Information Systems Engineering Student
+name: Ömer Çolak
+role: Information Systems Engineering Student @ MSKU
+experience:
+  - Aegean Regional Representative @ IEEE Computer Society Türkiye SAC
+  - Cybersecurity Trainee @ Siber Vatan
+  - Information Systems & Digital Support @ MSKU (part-time)
 languages: [C, Python, C#]
-interests: [Software Development, Computer Science, Artificial Intelligence]
+interests: [Cybersecurity, System Architecture, Hardware, Software Development]
 status: Always Learning
 ```
 
@@ -37,9 +41,14 @@ status: Always Learning
 
 <div align="center">
 
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=omer-clk&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=080B0E&title_color=00FF9C&text_color=83DDBA" height="165" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=omer-clk&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=080B0E&title_color=00FF9C&text_color=83DDBA&hide=makefile" height="165" alt="Top languages" />
 
 </div>
+
+### `> contact`
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-080B0E?style=for-the-badge&logo=linkedin&logoColor=00FF9C)](https://www.linkedin.com/in/%C3%B6mer-%C3%A7olak-1338a739b)
+[![Email](https://img.shields.io/badge/Email-080B0E?style=for-the-badge&logo=gmail&logoColor=00FF9C)](mailto:hanliomercolak@gmail.com)
 
 ---
 
