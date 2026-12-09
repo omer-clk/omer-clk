@@ -1,4 +1,7 @@
-## Hi there 👋
+
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Omer GitHub Banner">
+</p>
 
 <!--
 **omer-clk/omer-clk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
