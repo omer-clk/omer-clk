@@ -14,7 +14,7 @@
 
 ```yaml
 name: Omer
-role: Engineering Student
+role: Information Systems Engineering Student
 languages: [C, Python, C#]
 interests: [Software Development, Computer Science, Artificial Intelligence]
 status: Always Learning
@@ -32,7 +32,6 @@ status: Always Learning
 
 - [`healthy-living-tracker`](https://github.com/omer-clk/healthy-living-tracker)
 - [`salon-reservation-system`](https://github.com/omer-clk/salon-reservation-system)
-- [`vki-hesaplayici`](https://github.com/omer-clk/vki-hesaplayici)
 
 ### `> github_stats`
 
